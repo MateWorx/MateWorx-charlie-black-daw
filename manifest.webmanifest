@@ -1,0 +1,16 @@
+{
+  "name": "Charlie Black Studios DAW",
+  "short_name": "CB Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23171717'/%3E%3Cpath d='M140 112h128c80 0 126 43 126 105 0 37-19 66-52 82 43 14 68 45 68 87 0 71-53 114-140 114H140zm76 68v86h53c34 0 52-16 52-43s-18-43-52-43zm0 149v103h62c39 0 59-18 59-51s-20-52-59-52z' fill='%23008083'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
