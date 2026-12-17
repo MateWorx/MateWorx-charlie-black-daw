@@ -21,7 +21,7 @@
 <main class="shell">
   <header class="topbar">
     <div class="brand">
-      <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="CB logo"><rect width="64" height="64" rx="13" fill="#202626"/><path d="M17 11h17c10 0 16 5 16 14 0 5-3 9-7 11 6 2 9 6 9 12 0 9-7 15-18 15H17zm10 9v12h7c4 0 6-2 6-6s-2-6-6-6zm0 20v14h8c5 0 7-2 7-7s-2-7-7-7z" fill="#008083" transform="translate(-3 -4) scale(.92)"/></svg>
+      <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="CB logo"><rect width="64" height="64" rx="13" fill="#202626"/><text x="32" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-2" fill="#008083">CB</text></svg>
       <div><h1>Charlie Black Studios DAW</h1><small>Charlie Black Studios · @cecilswart45</small></div>
     </div>
     <div class="session-actions"><button id="saveSession">Save session</button><button id="loadSession">Load session</button><button id="exportWav" class="accent">Export Master WAV</button></div>
@@ -33,7 +33,7 @@
   </section>
   <section id="dropzone" class="dropzone">
     <div><strong>Upload stems or reference audio</strong><small>WAV · MP3 · OGG · M4A · MP4 · MOV · WebM — drop files anywhere in the app</small></div>
-    <div class="actions"><button id="loadDemo" class="primary">Load Demo Stems</button><button id="uploadBtn">Upload Stems</button><input id="audioFiles" class="file-input" type="file" multiple accept="audio/*,video/mp4,video/quicktime,video/webm"></div>
+    <div class="actions"><button id="loadDemo" class="primary">Load Demo Stems</button><button id="uploadBtn">Upload Stems</button><input id="audioFiles" class="file-input" type="file" multiple accept=".wav,.mp3,.ogg,.m4a,.mp4,.mov,.webm,audio/*,video/mp4,video/quicktime,video/webm"></div>
   </section>
   <div class="grid">
     <div>
@@ -58,7 +58,7 @@
       <section id="mimicTab" class="tab-content panel">
         <div class="panel-head"><h2>Suno MIDI &amp; Mimic</h2><span class="muted">Client-side reference analysis</span></div>
         <div class="panel-body">
-          <div class="midi-zone"><strong>Analyze reference clip, video audio, or screenshot</strong><p class="hint">Audio and video use browser decoding; image files can be attached as visual references but do not produce audio analysis.</p><button id="referenceUpload">Choose reference</button><input id="referenceFiles" class="file-input" type="file" accept="audio/*,video/*,image/*"></div>
+          <div class="midi-zone"><strong>Analyze reference clip, video audio, or screenshot</strong><p class="hint">Audio and video use browser decoding; image files can be attached as visual references but do not produce audio analysis.</p><button id="referenceUpload">Choose reference</button><input id="referenceFiles" class="file-input" type="file" accept=".wav,.mp3,.ogg,.m4a,.mp4,.mov,.webm,.png,.jpg,.jpeg,.gif,.webp,audio/*,video/*,image/*"></div>
           <div class="analyze-grid"><div class="readout">Tempo<strong id="analysisBpm">— BPM</strong></div><div class="readout">Estimated key<strong id="analysisKey">—</strong></div><div class="readout">Rhythmic density<strong id="analysisDensity">—</strong></div><div class="readout">Spectral tilt<strong id="analysisTilt">—</strong></div><div class="readout">Stereo width<strong id="analysisWidth">—</strong></div></div>
           <div class="actions"><label>Adherence <select id="adherence"><option>Balanced</option><option>Close</option><option>Inspired</option></select></label><button id="mimicCurve">Mimic Tonal Curve</button><span class="hint">Applies analyzed tonal shaping to the selected track EQ.</span></div>
           <h3 class="section-title" style="margin-top:16px">Audio to MIDI extractor</h3><div class="actions"><label>Sensitivity <input id="sensitivity" type="range" min="1" max="10" value="5"></label><label>Quantize <select id="quantize"><option value="4">1/4</option><option value="8">1/8</option><option value="16" selected>1/16</option></select></label><button id="extractMidi">Extract MIDI from selected track</button><button id="exportMidi">Export .mid</button></div>
